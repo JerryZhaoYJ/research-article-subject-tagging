@@ -1,0 +1,4 @@
+accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1,model,fit_time_sec,predict_time_sec,field,field_column
+0.7283,0.7294,0.6983,0.7105,0.7276,0.7283,0.7254,Logistic Regression baseline (title + abstract),46.0654,1.731,title + abstract,text_combined
+0.7223,0.7212,0.6909,0.7024,0.7208,0.7223,0.7188,Logistic Regression baseline (abstract only),48.2147,1.6179,abstract only,text_abstract
+0.6472,0.6517,0.5882,0.6075,0.6489,0.6472,0.6399,Logistic Regression baseline (title only),11.6869,0.2019,title only,text_title

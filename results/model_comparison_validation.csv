@@ -1,0 +1,4 @@
+accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1,model,fit_time_sec,predict_time_sec
+0.7414,0.7369,0.7218,0.728,0.7393,0.7414,0.7394,Linear SVM + TF-IDF,19.6868,1.7239
+0.7283,0.7294,0.6983,0.7105,0.7276,0.7283,0.7254,Logistic Regression + TF-IDF,46.4679,1.7667
+0.7013,0.6781,0.7166,0.6886,0.7125,0.7013,0.7005,MultinomialNB + CountVectorizer,17.5049,1.6763

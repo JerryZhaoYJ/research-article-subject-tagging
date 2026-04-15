@@ -1,0 +1,16 @@
+true_label,predicted_label,count
+phys_sci,engi_tech,276
+engi_tech,phys_sci,267
+life_sci,phys_sci,259
+phys_sci,life_sci,201
+healh_sci,phys_sci,182
+phys_sci,healh_sci,161
+life_sci,healh_sci,105
+healh_sci,life_sci,71
+soc_sci,phys_sci,56
+soc_sci,engi_tech,52
+life_sci,engi_tech,43
+soc_sci,life_sci,41
+soc_sci,healh_sci,41
+engi_tech,life_sci,40
+phys_sci,soc_sci,31
