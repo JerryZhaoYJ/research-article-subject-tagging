@@ -6,7 +6,7 @@ This project is framed as an **offline batch classification** problem: the unive
 
 ## Project overview
 
-We predict an article's `subject` from its `title` and `abstract`, compare multiple text representations and traditional machine learning models, and then inspect model errors to understand where the classifier struggles.
+I predict an article's `subject` from its `title` and `abstract`, compare multiple text representations and traditional machine learning models, and then inspect model errors to understand where the classifier struggles.
 
 **Input**
 - `title`
